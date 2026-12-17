@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TazaAba - качество воздуха в Оше</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="cityBanner" class="banner hidden" role="alert"></div>
+
+  <header>
+    <h1>TazaAba</h1>
+    <p>Качество воздуха в Оше: сообщите, какой воздух в вашем районе</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Добавить отчёт</h2>
+      <form id="reportForm" novalidate>
+        <div>
+          <label for="district">Район</label>
+          <select id="district" required></select>
+        </div>
+        <div>
+          <label for="aqi">AQI (0-500)</label>
+          <input id="aqi" type="number" inputmode="numeric" min="0" max="500" step="1" required>
+        </div>
+        <div>
+          <label for="comment">Комментарий</label>
+          <textarea id="comment" rows="3" maxlength="300" placeholder="Например: сильный дым с утра"></textarea>
+        </div>
+        <button id="submitBtn" type="submit">Отправить</button>
+      </form>
+      <div id="formMessage" class="message hidden" aria-live="polite"></div>
+    </section>
+
+    <section>
+      <h2>Средний AQI по районам</h2>
+      <div id="cityAvg" class="city-avg"></div>
+      <div id="stats"></div>
+    </section>
+
+    <section class="wide">
+      <h2>Все отчёты (новые сверху)</h2>
+      <div id="reports"></div>
+    </section>
+  </main>
+
+  <footer>TazaAba &copy; 2026 &middot; Намазбеков Нурсултан</footer>
+
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

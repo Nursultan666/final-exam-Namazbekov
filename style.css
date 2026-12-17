@@ -1,0 +1,141 @@
+/* Theme: Kyrgyz Ethno - cream, red, gold */
+:root {
+  --cream: #f6ecd6;
+  --cream-dark: #ead9b5;
+  --red: #b3261e;
+  --red-dark: #8a1b15;
+  --gold: #c9971c;
+  --ink: #3a2a1a;
+  --green: #2e7d32;
+  --yellow: #f2c200;
+  --orange: #ef7d00;
+  --level-red: #c62828;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+header {
+  background: var(--red);
+  color: var(--cream);
+  text-align: center;
+  padding: 20px 16px;
+  border-bottom: 6px solid var(--gold);
+}
+header h1 { margin: 0; font-size: 1.8rem; letter-spacing: 1px; }
+header p { margin: 4px 0 0; color: var(--cream-dark); }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 800px) {
+  main { grid-template-columns: 1fr 1fr; }
+  .wide { grid-column: 1 / -1; }
+}
+
+section {
+  background: #fffaf0;
+  border: 2px solid var(--gold);
+  border-radius: 10px;
+  padding: 16px;
+}
+section h2 {
+  margin-top: 0;
+  color: var(--red);
+  border-bottom: 2px dashed var(--gold);
+  padding-bottom: 6px;
+}
+
+/* Banner (special rule) */
+.banner {
+  background: var(--level-red);
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  padding: 14px 16px;
+  border-bottom: 4px solid var(--gold);
+}
+.hidden { display: none; }
+
+/* Form */
+form { display: grid; gap: 12px; }
+label { font-weight: 600; display: block; margin-bottom: 4px; }
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 2px solid var(--cream-dark);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+}
+input:focus, select:focus, textarea:focus { outline: 3px solid var(--gold); border-color: var(--gold); }
+button {
+  background: var(--red);
+  color: var(--cream);
+  border: 2px solid var(--gold);
+  border-radius: 6px;
+  padding: 12px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: var(--red-dark); }
+button:disabled { opacity: 0.6; cursor: wait; }
+
+/* Messages */
+.message { padding: 10px; border-radius: 6px; margin-top: 10px; }
+.message.error { background: #fde7e5; color: var(--red-dark); border: 1px solid var(--red); }
+.message.success { background: #e5f3e6; color: #1b5e20; border: 1px solid var(--green); }
+.state { text-align: center; padding: 16px; color: #7a6544; }
+
+/* Level badges */
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: #fff;
+}
+.badge.green { background: var(--green); }
+.badge.yellow { background: var(--yellow); color: #3a2a1a; }
+.badge.orange { background: var(--orange); }
+.badge.red { background: var(--level-red); }
+
+/* Lists */
+ul { list-style: none; margin: 0; padding: 0; }
+li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--cream-dark);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  align-items: center;
+}
+li:last-child { border-bottom: none; }
+.meta { color: #7a6544; font-size: 0.85rem; width: 100%; }
+.worst { font-size: 0.8rem; color: var(--level-red); font-weight: bold; }
+.city-avg { font-size: 1.1rem; margin-bottom: 8px; }
+
+footer {
+  text-align: center;
+  padding: 16px;
+  margin-top: 8px;
+  background: var(--red);
+  color: var(--cream);
+  border-top: 6px solid var(--gold);
+}
