@@ -22,3 +22,6 @@ create policy "anon can insert reports"
   on reports for insert
   to anon
   with check (true);
+
+-- Table privileges for anon (needed in addition to RLS)
+grant select, insert on public.reports to anon;
