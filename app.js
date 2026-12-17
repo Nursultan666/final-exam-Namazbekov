@@ -8,7 +8,6 @@ const SUPABASE_KEY = "sb_publishable_k0-5ahbGzS81xm4GoNbV8w_DBBEktcC";
 const API = SUPABASE_URL + "/rest/v1/reports";
 const HEADERS = {
   apikey: SUPABASE_KEY,
-  Authorization: "Bearer " + SUPABASE_KEY,
   "Content-Type": "application/json",
 };
 
