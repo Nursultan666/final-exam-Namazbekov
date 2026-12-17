@@ -2,7 +2,7 @@
 // Business rules live in logic.js.
 
 // Only the PUBLIC (anon / publishable) key here. Never the service_role key!
-const SUPABASE_URL = "sb_publishable_k0-5ahbGzS81xm4GoNbV8w_DBBEktcC";
+const SUPABASE_URL = "https://demcynyjqwdplfflqlfd.supabase.co";
 const SUPABASE_KEY = "sb_publishable_k0-5ahbGzS81xm4GoNbV8w_DBBEktcC";
 
 const API = SUPABASE_URL + "/rest/v1/reports";
